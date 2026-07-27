@@ -1,0 +1,10 @@
+.git
+.venv
+venv
+__pycache__
+.pytest_cache
+.ipynb_checkpoints
+artifacts/*
+!artifacts/.gitkeep
+*.pyc
+.DS_Store

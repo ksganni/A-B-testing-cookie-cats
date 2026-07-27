@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# Local env
+.env
+.mplconfig/
+
+# Keep folders, ignore generated outputs inside
+artifacts/*
+!artifacts/.gitkeep
+!artifacts/README.md
+data/processed/*
+!data/processed/.gitkeep
+
+# Optional: uncomment if you do not want to push the CSV
+# data/raw/cookie_cats.csv
